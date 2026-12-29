@@ -10,8 +10,7 @@ Docker Desktop açıkken PowerShell'de Dijirota klasöründe şu komutu çalış
 
 Mağaza: http://localhost:8100
 
-
-
+Yayına almadan önce yönetici hesabı ve veritabanı için benzersiz parolalar belirleyin. Giriş bilgilerini Git deposunda saklamayın.
 
 ## PayTR
 
